@@ -1,0 +1,86 @@
+{
+  "age_4_8": {
+    "label": "Nhóm 4 - 8 tuổi (Starters / Movers)",
+    "description": "Câu hỏi ngắn, từ vựng cơ bản, màu sắc & sở thích.",
+    "speech_rate": 0.88,
+    "questions": [
+      {
+        "id": "k1",
+        "text": "Hello! I am your English teacher today. What is your name, and how old are you?",
+        "video_path": "data/videos/k1.mp4",
+        "image_path": "",
+        "max_seconds": 15
+      },
+      {
+        "id": "k2",
+        "text": "Look at the picture! What animal can you see? And what color is the apple?",
+        "video_path": "data/videos/k2.mp4",
+        "image_path": "data/images/k2_cat_apple.png",
+        "max_seconds": 20
+      },
+      {
+        "id": "k3",
+        "text": "Great job! Now, tell me what you like to do on the weekend. Do you like playing games or watching TV?",
+        "video_path": "data/videos/k3.mp4",
+        "image_path": "",
+        "max_seconds": 20
+      }
+    ]
+  },
+  "age_9_15": {
+    "label": "Nhóm 9 - 15 tuổi (Movers / KET / PET)",
+    "description": "Giới thiệu bản thân, mô tả tranh tình huống và kể về kỳ nghỉ.",
+    "speech_rate": 0.95,
+    "questions": [
+      {
+        "id": "t1",
+        "text": "Hi there! Welcome to our speaking test. Can you introduce yourself and tell me about your favorite subject at school?",
+        "video_path": "data/videos/t1.mp4",
+        "image_path": "",
+        "max_seconds": 45
+      },
+      {
+        "id": "t2",
+        "text": "Now, look at this picture carefully. Please describe what the people are doing and what the weather is like.",
+        "video_path": "data/videos/t2.mp4",
+        "image_path": "data/images/t2_park.png",
+        "max_seconds": 45
+      },
+      {
+        "id": "t3",
+        "text": "Tell me about the best holiday or trip you have ever had. Where did you go, and why did you enjoy it?",
+        "video_path": "data/videos/t3.mp4",
+        "image_path": "",
+        "max_seconds": 45
+      }
+    ]
+  },
+  "age_16_30": {
+    "label": "Nhóm 16 - 30 tuổi (KET / PET / FCE)",
+    "description": "Phỏng vấn mục tiêu, trình bày quan điểm và phản biện chủ đề xã hội.",
+    "speech_rate": 1.0,
+    "questions": [
+      {
+        "id": "a1",
+        "text": "Hello and welcome! To start, could you briefly introduce yourself and share why you want to improve your English right now?",
+        "video_path": "data/videos/a1.mp4",
+        "image_path": "",
+        "max_seconds": 60
+      },
+      {
+        "id": "a2",
+        "text": "Some people prefer working or studying from home, while others prefer going to an office or classroom. Which one do you prefer, and why?",
+        "video_path": "data/videos/a2.mp4",
+        "image_path": "",
+        "max_seconds": 90
+      },
+      {
+        "id": "a3",
+        "text": "That is an interesting point. Do you think artificial intelligence will completely replace human teachers in the future? Please explain your perspective.",
+        "video_path": "data/videos/a3.mp4",
+        "image_path": "",
+        "max_seconds": 90
+      }
+    ]
+  }
+}
